@@ -2,5 +2,7 @@
     "VersionConfig": 3,
     "Placa": "001-1226-GD",
     "IdP": "4b264ae1f3bda7b54f91df77f4f6d9de",
-    "Flotador": "NC"
+    "Flotador": "NC",
+    "Ip": "https://dev.vibrancy.com.co/api/telemetry",
+    "Puerto": 443
 }
