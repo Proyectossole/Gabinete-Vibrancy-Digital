@@ -1,8 +1,8 @@
 {
-    "VersionConfig": 5,
+    "VersionConfig": 6,
     "Placa": "002-1226-GD",
     "IdP": "bba5cdcc68c8040e440f65a02b584ce1",
     "Flotador": "NO",
-    "Ip": "https://dev.vibrancy.com.co/api/telemetry",
+    "Ip": "https://app.vibrancy.com.co/api/telemetry",
     "Puerto": 443
 }
